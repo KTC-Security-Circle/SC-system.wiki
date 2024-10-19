@@ -2,15 +2,15 @@
 
 ## プロジェクト概要
 
-このプロジェクトは、**[プロジェクト名]** です。主な目的は、**[プロジェクトの目的]** です。このWikiでは、開発に必要な情報を集約し、開発者間の知識共有を支援します。
+このプロジェクトは、**SC-system** です。このWikiでは、開発に必要な情報を集約し、開発者間の知識共有を支援します。
 
 - **プロジェクト名**: SC-system
 - **バージョン**: なし
 - **リポジトリ**: 以下の各リポジトリについては、それぞれのWikiページで詳細な開発ガイドラインを確認してください。
-  - [SC-system-frontend](https://github.com/KTC-Security-Circle/SC-system-frontend) - 詳細は [Frontend Wiki](https://github.com/KTC-Security-Circle/SC-system-frontend/wiki)
-  - [SC-system-backend](https://github.com/KTC-Security-Circle/SC-system-backend) - 詳細は [Backend Wiki](https://github.com/KTC-Security-Circle/SC-system-backend/wiki)
-  - [SC-system-ai](https://github.com/KTC-Security-Circle/SC-system-ai) - 詳細は [AI Wiki](https://github.com/KTC-Security-Circle/SC-system-ai/wiki)
-- **最新リリース日**: [リリース日]
+  - [SC-system-frontend](https://github.com/KTC-Security-Circle/SC-system-frontend) - 詳細は [Frontend Wiki](https://github.com/KTC-Security-Circle/wiki/Frontend)
+  - [SC-system-backend](https://github.com/KTC-Security-Circle/SC-system-backend) - 詳細は [Backend Wiki](https://github.com/KTC-Security-Circle/wiki/Backend)
+  - [SC-system-ai](https://github.com/KTC-Security-Circle/SC-system-ai) - 詳細は [AI Wiki](https://github.com/KTC-Security-Circle/wiki/AI)
+- **最新リリース日**: 未定
 
 ## 開発環境
 
@@ -19,32 +19,6 @@
 - [Frontend 開発環境](https://github.com/KTC-Security-Circle/SC-system-frontend/wiki/開発環境)
 - [Backend 開発環境](https://github.com/KTC-Security-Circle/SC-system-backend/wiki/開発環境)
 - [AI 開発環境](https://github.com/KTC-Security-Circle/SC-system-ai/wiki/開発環境)
-
-1. リポジトリをクローンします。
-   ```bash
-   git clone [リポジトリURL]
-   ```
-2. 必要な依存パッケージをインストールします。
-   ```bash
-   [例: poetry install / npm install]
-   ```
-3. 開発用サーバを立ち上げます。
-   ```bash
-   [例: python manage.py runserver]
-   ```
-
-## プロジェクトのディレクトリ構造
-
-以下にプロジェクトのディレクトリ構造を示します。
-
-```
-[プロジェクト名]/
-  |- src/             # ソースコード
-  |- tests/           # テストコード
-  |- docs/            # ドキュメント
-  |- .gitignore       # Gitの設定ファイル
-  |- README.md        # プロジェクト概要の説明
-```
 
 ## 開発ガイドライン
 
