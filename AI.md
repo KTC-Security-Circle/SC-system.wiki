@@ -23,14 +23,14 @@
 ### セットアップ手順
 
 1. リポジトリをクローンします。
-   ```bash
-   git clone https://github.com/KTC-Security-Circle/SC-system-ai
-   ```
+  ```bash
+  git clone https://github.com/KTC-Security-Circle/SC-system-ai
+  ```
 2. 環境を構築します。
-   ```bash
+  ```bash
   # リポジトリをVSCodeで開く
-   code .
-   ```
+  code .
+  ```
   DevContainerでプロジェクトを開く
   > 初回はビルドを挟むので、時間がかかります。
   自動で仮想環境が作成され、少し待てば作業環境の構築が完了します。
@@ -69,7 +69,7 @@ SC-system-ai/
 
 ### Q: 外部パッケージを追加する方法は？
 A: 外部パッケージはPoetryが管理しています。次のコマンドを入力し追加した後、環境をリビルドしてください。
-```
+```bash
 poetry add "外部パッケージ名"
 
 # 開発時のみに使用するパッケージの場合
