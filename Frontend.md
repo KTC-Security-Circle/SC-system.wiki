@@ -28,6 +28,15 @@
 SC-system-frontend/
   |- src/               # ソースコード
   |- README.md          # プロジェクト概要の説明
+  |- .eslintrc.json     # プロジェクト概要の説明
+  |- .gitignore         # プロジェクト概要の説明
+  |- next.config.mjs     # プロジェクト概要の説明
+  |- package-lock.json     # プロジェクト概要の説明
+  |- package.json     # プロジェクト概要の説明
+  |- postcss.config.mjs     # プロジェクト概要の説明
+  |- tailwind.config.mjs     # プロジェクト概要の説明
+  |- tsconfig.json      # プロジェクト概要の説明
+
 
 ```
 
