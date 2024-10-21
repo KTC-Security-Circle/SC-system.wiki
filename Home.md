@@ -10,6 +10,8 @@
   - [SC-system-frontend](https://github.com/KTC-Security-Circle/SC-system-frontend) - 詳細は [Frontend Wiki](https://github.com/KTC-Security-Circle/SC-system/wiki/Frontend)
   - [SC-system-backend](https://github.com/KTC-Security-Circle/SC-system-backend) - 詳細は [Backend Wiki](https://github.com/KTC-Security-Circle/SC-system/wiki/Backend)
   - [SC-system-ai](https://github.com/KTC-Security-Circle/SC-system-ai) - 詳細は [AI Wiki](https://github.com/KTC-Security-Circle/SC-system/wiki/AI)
+- **開発ガイドライン**: [開発ガイドライン Wiki](https://github.com/KTC-Security-Circle/SC-system/wiki/開発ガイドライン)
+- **制作物**: [制作物 Wiki](https://github.com/KTC-Security-Circle/SC-system/wiki/制作物)
 - **最新リリース日**: 未定
 
 ## 開発環境
