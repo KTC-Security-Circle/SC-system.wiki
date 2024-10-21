@@ -14,6 +14,7 @@
 - **Python**: バージョン Python 3.10.15(Docker image)
 - **仮想環境ツール**: poetry(.venvをリポジトリ内に作成)
 - **メインフレームワーク**: [LangChain](https://python.langchain.com/docs/introduction/)
+- **Linter, Formatter**: Ruff
 - **推奨エディタ**: VSCode
 - **開発環境**: Dockerが使用できる環境
   - **推奨**: 
