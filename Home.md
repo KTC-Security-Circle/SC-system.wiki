@@ -34,7 +34,7 @@
 このプロジェクトでは以下のGitHubの機能を活用して開発します。
 細かな詳細はWikiの開発ガイドラインを参照してください。
 - **Wiki**: このWikiではプロジェクト全体の概要を記載しています。詳細な技術情報や開発ガイドラインは各リポジトリのWikiをご参照ください。
-- **プロジェクトボード**: 進行中のタスクは [GitHub Projects](プロジェクトボードのリンク) で確認できます。
+- **プロジェクトボード**: 進行中のタスクは [GitHub Projects](https://github.com/orgs/KTC-Security-Circle/projects/4) で確認できます。
 - **Issues**: バグや機能追加のリクエストは [GitHub Issues](リポジトリのIssuesリンク) を通じて管理します。
 - **プルリクエスト (PR)**: 新機能や修正を提案する場合は、ブランチを作成し [プルリクエスト](リポジトリのPull Requestsリンク) を提出してください。
 
@@ -46,7 +46,7 @@ pass
 ## 重要リンク
 
 - **リポジトリ**: [SC-system-frontend](https://github.com/KTC-Security-Circle/SC-system-frontend), [SC-system-backend](https://github.com/KTC-Security-Circle/SC-system-backend), [SC-system-ai](https://github.com/KTC-Security-Circle/SC-system-ai)
-- **プロジェクトボード**: [GitHub Projects](https://github.com/KTC-Security-Circle/SC-system/wiki)
+- **プロジェクトボード**: [GitHub Projects](https://github.com/orgs/KTC-Security-Circle/projects/4)
 
 ---
 
