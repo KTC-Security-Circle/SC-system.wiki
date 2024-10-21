@@ -23,7 +23,8 @@
 ## 開発ガイドライン
 
 - **ブランチ命名規則**、**コードスタイル**、**プルリクエスト**などの詳細はWikiページに記載しています。
-　- [開発ガイドライン](https://github.com/KTC-Security-Circle/SC-system/wiki/開発ガイドライン)
+  - [開発ガイドライン](https://github.com/KTC-Security-Circle/SC-system/wiki/開発ガイドライン)
+
 - また、細かな部分に関してはそれぞれのWikiページに記載しています。
   - [Frontend Wiki](https://github.com/yourorg/SC-system-frontend/wiki)
   - [Backend Wiki](https://github.com/yourorg/SC-system-backend/wiki)
