@@ -59,7 +59,7 @@ SC-system-ai/
 
 ## 開発ガイドライン
 
-大まかなルールについては全体の開発ガイドラインに則ってください。
+大まかなルールについては[全体の開発ガイドライン](https://github.com/KTC-Security-Circle/SC-system/wiki/開発ガイドライン)に則ってください。
 
 - **コードスタイル**: PEP8 ルールに従ってください。
 - **ブランチ命名規則**: `feature/`、`experiment/`、`bugfix/` などを使用します。
