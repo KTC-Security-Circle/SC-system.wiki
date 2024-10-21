@@ -22,35 +22,31 @@
 
 ## 開発ガイドライン
 
-- **ブランチ命名規則**、**コードスタイル**、**プルリクエスト**などの詳細は各リポジトリのWikiページに記載しています。
+- **ブランチ命名規則**、**コードスタイル**、**プルリクエスト**などの詳細はWikiページに記載しています。
+　- [開発ガイドライン](https://github.com/KTC-Security-Circle/SC-system/wiki/開発ガイドライン)
+- また、細かな部分に関してはそれぞれのWikiページに記載しています。
   - [Frontend Wiki](https://github.com/yourorg/SC-system-frontend/wiki)
   - [Backend Wiki](https://github.com/yourorg/SC-system-backend/wiki)
   - [AI Wiki](https://github.com/yourorg/SC-system-ai/wiki)
 
 ### GitHub 活用方法
 
+このプロジェクトでは以下のGitHubの機能を活用して開発します。
+細かな詳細はWikiの開発ガイドラインを参照してください。
 - **Wiki**: このWikiではプロジェクト全体の概要を記載しています。詳細な技術情報や開発ガイドラインは各リポジトリのWikiをご参照ください。
+- **プロジェクトボード**: 進行中のタスクは [GitHub Projects](プロジェクトボードのリンク) で確認できます。
 - **Issues**: バグや機能追加のリクエストは [GitHub Issues](リポジトリのIssuesリンク) を通じて管理します。
 - **プルリクエスト (PR)**: 新機能や修正を提案する場合は、ブランチを作成し [プルリクエスト](リポジトリのPull Requestsリンク) を提出してください。
-- **プロジェクトボード**: 進行中のタスクは [GitHub Projects](プロジェクトボードのリンク) で確認できます。
+
 
 ## よくある質問 (FAQ)
 
-### Q: セットアップ中に依存関係エラーが発生します
-A: 依存関係が不足している場合は、`[コマンド例]` を試してください。
-
-### Q: テストの実行方法を教えてください
-A: 次のコマンドでテストを実行できます。
-```bash
-[例: pytest]
-```
+pass
 
 ## 重要リンク
 
-- **リポジトリ**: [SC-system-frontend](https://github.com/yourorg/SC-system-frontend), [SC-system-backend](https://github.com/yourorg/SC-system-backend), [SC-system-ai](https://github.com/yourorg/SC-system-ai)
-- **APIドキュメント**: [APIドキュメントリンク]
-- **バグトラッカー (Issues)**: [GitHub Issuesリンク]
-- **プロジェクトボード**: [GitHub Projectsリンク]
+- **リポジトリ**: [SC-system-frontend](https://github.com/KTC-Security-Circle/SC-system-frontend), [SC-system-backend](https://github.com/KTC-Security-Circle/SC-system-backend), [SC-system-ai](https://github.com/KTC-Security-Circle/SC-system-ai)
+- **プロジェクトボード**: [GitHub Projects](https://github.com/KTC-Security-Circle/SC-system/wiki)
 
 ---
 
