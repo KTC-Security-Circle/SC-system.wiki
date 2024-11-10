@@ -20,22 +20,27 @@
   git clone https://github.com/KTC-Security-Circle/SC-system-frontend
   ```
 2. 環境を構築します。
-
-
+```bash
+code .
+```
+DevContainerでプロジェクトを開く
+  > 初回はビルドを挟むので、時間がかかります。
+  自動で仮想環境が作成され、少し待てば作業環境の構築が完了します。
+  開発をする際はProjectsからIssueを立てて作業に取り組んでください。
 ## ディレクトリ構造
 
 ```
 SC-system-frontend/
   |- src/               # ソースコード
   |- README.md          # プロジェクト概要の説明
-  |- .eslintrc.json     # プロジェクト概要の説明
-  |- .gitignore         # プロジェクト概要の説明
-  |- next.config.mjs     # プロジェクト概要の説明
-  |- package-lock.json     # プロジェクト概要の説明
-  |- package.json     # プロジェクト概要の説明
-  |- postcss.config.mjs     # プロジェクト概要の説明
-  |- tailwind.config.mjs     # プロジェクト概要の説明
-  |- tsconfig.json      # プロジェクト概要の説明
+  |- .eslintrc.json     # 設定ファイル
+  |- .gitignore         # 設定ファイル
+  |- next.config.mjs     # 設定ファイル
+  |- package-lock.json     # 設定ファイル
+  |- package.json     # 設定ファイル
+  |- postcss.config.mjs     # 設定ファイル
+  |- tailwind.config.mjs     # 設定ファイル
+  |- tsconfig.json      # 設定ファイル
 
 
 ```
