@@ -31,16 +31,16 @@ DevContainerでプロジェクトを開く
 
 ```
 SC-system-frontend/
-  |- src/               # ソースコード
-  |- README.md          # プロジェクト概要の説明
-  |- .eslintrc.json     # 設定ファイル
-  |- .gitignore         # 設定ファイル
+  |- src/                # ソースコード
+  |- README.md           # プロジェクト概要の説明
+  |- .eslintrc.json      # 設定ファイル
+  |- .gitignore          # 設定ファイル
   |- next.config.mjs     # 設定ファイル
-  |- package-lock.json     # 設定ファイル
-  |- package.json     # 設定ファイル
-  |- postcss.config.mjs     # 設定ファイル
-  |- tailwind.config.mjs     # 設定ファイル
-  |- tsconfig.json      # 設定ファイル
+  |- package-lock.json   # 設定ファイル
+  |- package.json        # 設定ファイル
+  |- postcss.config.mjs  # 設定ファイル
+  |- tailwind.config.mjs # 設定ファイル
+  |- tsconfig.json       # 設定ファイル
 
 
 ```
