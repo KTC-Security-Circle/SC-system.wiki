@@ -8,10 +8,14 @@
 - **リポジトリ**: [SC-system-frontend](https://github.com/KTC-Security-Circle/SC-system-frontend)
 
 ## 開発環境
-
 ### 必要なツール
 
-- 
+- メインフレームワーク：Next.js
+- 推奨エディタ：VSCode
+- 開発環境：Dockerが使用できる環境
+  - 推奨：
+    - Windows：WSL, Docker, DevContainer
+    - Mac:Docker, DevContainer
 
 ### セットアップ手順
 
@@ -19,11 +23,9 @@
   ```bash
   git clone https://github.com/KTC-Security-Circle/SC-system-frontend
   ```
-2. 環境を構築します。
-```bash
-code .
-```
-DevContainerでプロジェクトを開く
+2. 拡張機能のインストールを行なう<br>
+VScodeの拡張機能のDevContainerをインストールする
+3. DevContainerでプロジェクトを開く
   > 初回はビルドを挟むので、時間がかかります。
   自動で仮想環境が作成され、少し待てば作業環境の構築が完了します。
   開発をする際はProjectsからIssueを立てて作業に取り組んでください。
