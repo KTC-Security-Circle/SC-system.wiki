@@ -26,6 +26,7 @@
 2. 拡張機能のインストールを行なう<br>
 VScodeの拡張機能のDevContainerをインストールする
 3. DevContainerでプロジェクトを開く
+![devcontainerの画像](https://github.com/KTC-Security-Circle/SC-system/wiki/img/devcontainer.png)
   > 初回はビルドを挟むので、時間がかかります。
   自動で仮想環境が作成され、少し待てば作業環境の構築が完了します。
   開発をする際はProjectsからIssueを立てて作業に取り組んでください。
